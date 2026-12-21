@@ -1,6 +1,7 @@
-
 User-agent: OAI-SearchBot
-Allow: /
+Allow: /dead-zone/
 
 User-agent: *
-Allow: /
+Allow: /dead-zone/
+
+Sitemap: https://yegonrobert.github.io/dead-zone/sitemap.xml
